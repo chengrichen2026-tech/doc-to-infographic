@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+node_modules/
+output/
+outputs/
+qa/
+*.jpg
+*.jpeg
+*.png
+!skill/assets/**/*.png
